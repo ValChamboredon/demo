@@ -21,4 +21,11 @@ public class HelloControllerTest {
                .andExpect(status().isOk())
                .andExpect(content().string("oeoeoe"));
     }
+
+    @Test
+    public void testSayCI() throws Exception {
+        mockMvc.perform(get("/ci"))
+               .andExpect(status().isOk())
+               .andExpect(content().string("pipeline ci en place!!!!!!!!"));
+    }
 }

@@ -10,4 +10,9 @@ public class HelloController {
     public String sayHello() {
         return "oeoeoe";
     }
+
+    @GetMapping("/ci")
+    public String sayCI() {
+        return "pipeline ci en place!!!!!!!!";
+    }
 }
